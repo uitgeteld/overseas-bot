@@ -9,5 +9,4 @@ if (!TOKEN || !CLIENT_ID || !GITHUB_TOKEN) throw new Error("Missing environment 
 export const config = {
   TOKEN,
   CLIENT_ID,
-  GITHUB_TOKEN
 };

@@ -4,6 +4,7 @@ interface Categories {
 
 const categories: Categories = {
     util: '🔧 Utility',
+    voice: '🎤 Voice',
 };
 
 export const categorizer = {
