@@ -1,4 +1,5 @@
 import { ChatInputCommandInteraction, SlashCommandBuilder, Client } from "discord.js";
+import { Embed } from "../helpers/embedBuilder";
 
 export default {
     data: new SlashCommandBuilder()
@@ -11,7 +12,7 @@ export default {
 
         const ping = client.ws.ping;
 
-        await interaction.editReply({ content: `🏓 Pong! \nPing: ${ping}ms \nLatency: ${Date.now() - interaction.createdTimestamp}ms` });
+        await interaction.editReply({ embeds: [Embed.simple(`🏓 Pong! \nPing: ${ping}ms \nLatency: ${Date.now() - interaction.createdTimestamp}ms`)] });
 
     }
 };
