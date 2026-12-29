@@ -12,7 +12,6 @@ export default {
 
         const ping = client.ws.ping;
 
-        await interaction.editReply({ embeds: [Embed.simple(`🏓 Pong! \nPing: ${ping}ms \nLatency: ${Date.now() - interaction.createdTimestamp}ms`)] });
-
+        await interaction.editReply({ embeds: [Embed.simple("", `🏓 Pong! \nPing: ${ping}ms \nLatency: ${Date.now() - interaction.createdTimestamp}ms`)] });
     }
 };
