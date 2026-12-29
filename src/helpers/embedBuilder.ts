@@ -60,8 +60,8 @@ export class Embed extends EmbedBuilder {
   }
 
   // Presets
-  static simple(description: string): Embed {
-    return new Embed(description).color(DEFAULTS.color);
+  static simple(title: string, description: string): Embed {
+    return new Embed(title, description).color(DEFAULTS.color);
   }
 
   static success(description: string): Embed {
